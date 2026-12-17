@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Unit Converter</h1>
+  </header>
+  <p id="source" class="muted small">Select a measurement on a page, right-click it and choose "Convert units in …". Or type one below.</p>
+  <label for="text" class="lbl">Text to convert <span class="muted">(you can edit or type)</span></label>
+  <textarea id="text" rows="2" spellcheck="false" placeholder="For example: 5 ft 11 in, 180 lb, 25 °C, 2 cups flour"></textarea>
+  <section id="result" aria-label="Converted measurements" aria-live="polite">
+    <div id="summary" class="readas"></div>
+    <ul id="rows"></ul>
+  </section>
+  <p id="note" class="muted small"></p>
+  <div id="controls">
+    <button id="copyBtn" class="primary" type="button">Copy results</button>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <details id="settingsBox">
+    <summary>Settings</summary>
+    <fieldset>
+      <legend>Cups, pints and gallons</legend>
+      <label class="check"><input id="measUs" name="measures" type="radio" value="us"> US (cup 237 ml, pint 473 ml)</label>
+      <label class="check"><input id="measUk" name="measures" type="radio" value="uk"> UK and metric cup (cup 250 ml, pint 568 ml)</label>
+    </fieldset>
+  </details>
+  <footer class="muted">Works offline in your browser. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

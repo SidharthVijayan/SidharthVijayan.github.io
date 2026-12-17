@@ -1,0 +1,31 @@
+:root {
+  --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #94a3b8;
+  --accent: #0d9488; --accent2: #14b8a6; --good: #22c55e; --warn: #f59e0b; --bad: #ef4444;
+}
+* { box-sizing: border-box; }
+body { margin: 0; width: 400px; padding: 12px; font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: var(--bg); color: var(--text); }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+h1 { font-size: 15px; margin: 0; }
+button { font: inherit; border: 0; border-radius: 6px; cursor: pointer; padding: 6px 10px; background: var(--card); color: var(--text); }
+button.primary { background: var(--accent); color: #fff; font-weight: 600; }
+button:hover:not(:disabled) { filter: brightness(1.2); }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid #5eead4; outline-offset: 2px; }
+.muted { color: var(--muted); font-size: 12px; }
+.small { font-size: 11px; }
+.good { color: var(--good); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+#status { min-height: 18px; margin: 4px 0 2px; font-size: 13px; }
+#source { margin: 0 0 8px; }
+#modes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 6px; }
+#modes button { text-align: left; padding: 7px 10px; font-weight: 600; border: 1px solid #334155; }
+#modes button.on { background: var(--accent); border-color: var(--accent2); color: #fff; }
+#modes button:last-child { grid-column: span 2; }
+#modes .k { display: inline-block; min-width: 16px; font: 700 10px/16px ui-monospace, Consolas, monospace; text-align: center; background: #0f172a; color: #5eead4; border-radius: 3px; margin-right: 7px; }
+.opt { display: flex; gap: 6px; align-items: center; font-size: 12px; color: #cbd5e1; margin: 2px 0 8px; }
+.box { background: #f8fafc; color: #0f172a; border-radius: 8px; padding: 6px 10px; margin-bottom: 6px; max-height: 92px; overflow-y: auto; white-space: pre-wrap; word-break: break-word; }
+.box .lab { display: block; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #64748b; }
+#after { border-left: 4px solid var(--accent2); }
+#toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 8px; }
+details summary { cursor: pointer; color: #cbd5e1; font-size: 12px; }
+textarea { width: 100%; margin-top: 6px; font: inherit; background: #f8fafc; color: #0f172a; border-radius: 6px; border: 1px solid #334155; padding: 6px; resize: vertical; }
+#hint { margin: 8px 0 0; }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date Difference Calculator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Date Difference Calculator</h1>
+  </header>
+  <p id="source" class="muted small">Select a date on a page, right-click it and choose "Date difference for …". Or type one below.</p>
+  <textarea id="text" rows="2" spellcheck="false" aria-label="Date or text (you can edit or type)" placeholder="Type a date or text, for example: 25 Dec 2026 or from 1 Jan to 31 Mar 2027"></textarea>
+  <div class="pickrow"><span id="readas" class="readas"></span><span id="picks" role="group" aria-label="Dates found in the text, pick one to work with"></span></div>
+  <section id="result" aria-label="Results" aria-live="polite">
+    <div class="card">
+      <ul id="todayRows" class="rows"></ul>
+    </div>
+    <div class="card">
+      <div class="head"><label for="to">Compare with</label><span class="field"><input id="to" type="text" autocomplete="off" placeholder="another date"></span></div>
+      <ul id="betweenRows" class="rows"></ul>
+      <p id="betweenHint" class="hint"></p>
+    </div>
+    <div class="card">
+      <div class="head"><label for="amount">Add or subtract</label><span class="field"><input id="amount" type="text" inputmode="numeric" autocomplete="off"><select id="unit" aria-label="Unit"><option value="days">days</option><option value="weeks">weeks</option><option value="months">months</option><option value="years">years</option></select></span></div>
+      <ul id="addRows" class="rows inline"></ul>
+      <p id="addHint" class="hint"></p>
+    </div>
+  </section>
+  <p id="note" class="muted small"></p>
+  <div class="setrow"><label for="order">Dates like 03/04/2026 mean</label><select id="order"><option value="dmy">3 April (day first)</option><option value="mdy">March 4 (month first)</option></select></div>
+  <div id="controls">
+    <button id="copyBtn" class="primary" type="button">Copy results</button>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <footer class="muted">Works offline in your browser. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -41,6 +41,13 @@
     // Only the active-tab query should map to the sample iframe.
     // Tab List Exporter asks for currentWindow (no active) and uses the built-in sample set.
     if (q.active) {
+      // Noisy Tab Finder demo: the active tab comes from the made-up tab list.
+      try {
+        if (parentWin.__demoMode === 'tabs' && (parentWin.__demoTabs || []).length) {
+          const all = parentWin.__demoTabs;
+          return [all.find(t => t.active && (!q.currentWindow || t.windowId === 1)) || all.find(t => t.active) || all[0]];
+        }
+      } catch (e) {}
       return [sampleTab()];
     }
     const all = parentWin.__demoTabs || [];
@@ -138,7 +145,9 @@
         'document', 'location', 'self', 'window', 'globalThis', 'src',
         'return eval(src);'
       );
-      const last = runner(win.document, pageLocation(win), win, win, win, code);
+      let last = runner(win.document, pageLocation(win), win, win, win, code);
+      // Chrome waits for a promise returned by an injected script (e.g. Favicon & App Icon Viewer).
+      if (last && typeof last.then === 'function') last = await last;
       return [{ result: applyDemoUrl(last) }];
     } finally {
       undo();
@@ -344,6 +353,24 @@
         try { if (parentWin.__demoOpenUrl) parentWin.__demoOpenUrl(url); } catch (e) {}
         return { id: 2, url: url };
       },
+      update: async function (id, props) {
+        const all = parentWin.__demoTabs || [];
+        const t = all.find(x => x.id === id);
+        if (!t) return {};
+        props = props || {};
+        if ('muted' in props) {
+          t.mutedInfo = Object.assign({}, t.mutedInfo, { muted: !!props.muted, reason: 'extension', extensionId: props.muted ? 'innershift-demo' : undefined });
+        }
+        if (props.active) {
+          all.forEach(x => { if (x.windowId === t.windowId) x.active = false; });
+          t.active = true;
+          if (parentWin.__demoShowToast) parentWin.__demoShowToast('Demo', 'Switched to: ' + (t.title || t.url || 'untitled tab'));
+        }
+        return Object.assign({}, t);
+      },
+      onUpdated: { addListener: function () {} },
+      onRemoved: { addListener: function () {} },
+      onActivated: { addListener: function () {} },
       captureVisibleTab: async function () {
         try {
           if (parentWin.__demoCapture) return await parentWin.__demoCapture();
@@ -352,6 +379,30 @@
       }
     },
     scripting: {
+      insertCSS: async function (opts) {
+        const doc = sampleWin().document;
+        const root = new URL('../', location.href);
+        const add = (key, css) => {
+          const st = doc.createElement('style');
+          st.setAttribute('data-demo-css', key);
+          st.textContent = css;
+          (doc.head || doc.documentElement).appendChild(st);
+        };
+        for (const file of (opts && opts.files) || []) {
+          const css = await fetch(new URL(file, root)).then(r => { if (!r.ok) throw new Error('Could not load ' + file); return r.text(); });
+          add(file, css);
+        }
+        if (opts && typeof opts.css === 'string') add('inline', opts.css);
+      },
+      removeCSS: async function (opts) {
+        const doc = sampleWin().document;
+        for (const file of (opts && opts.files) || []) {
+          doc.querySelectorAll('style[data-demo-css="' + file + '"]').forEach(st => st.remove());
+        }
+        if (opts && typeof opts.css === 'string') {
+          doc.querySelectorAll('style[data-demo-css="inline"]').forEach(st => { if (st.textContent === opts.css) st.remove(); });
+        }
+      },
       executeScript: async function (opts) {
         if (opts && opts.files) return runFiles(opts.files);
         if (opts && opts.func) return runFunc(opts.func, opts.args);
@@ -360,6 +411,8 @@
     },
     windows: {
       getCurrent: async function () { return { id: 1, incognito: false }; },
+      getLastFocused: async function () { return { id: 1, incognito: false }; },
+      update: async function (id) { return { id: id, focused: true }; },
       create: async function (opts) {
         const url = (opts && opts.url) || '';
         try { if (parentWin.__demoOpenUrl) parentWin.__demoOpenUrl(url); } catch (e) {}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel Ruler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Pixel Ruler</h1>
+  </header>
+  <p id="status" class="muted" role="status">Checking this page…</p>
+  <div id="lastBox" class="last" hidden>
+    <div><span class="muted">Last measurement</span><strong id="lastSize"></strong><span id="lastInfo" class="muted"></span></div>
+    <button id="copyBtn" type="button">Copy</button>
+  </div>
+  <fieldset id="colorSet">
+    <legend>Line colour</legend>
+    <div id="colors" class="swatches"></div>
+  </fieldset>
+  <label class="opt"><input type="checkbox" id="snap"> Snap to element edges (hold Alt to measure freely)</label>
+  <label class="opt"><input type="checkbox" id="guides"> Show crosshair guides with the pointer's position</label>
+  <div id="toolbar">
+    <button id="toggleBtn" class="primary" type="button" disabled>Start measuring</button>
+  </div>
+  <footer class="muted">Drag on the page to measure; click an element for its size. Shift = straight line, arrow keys nudge, Esc finishes. Sizes are CSS pixels. Nothing on the page is changed, choices are not saved and nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

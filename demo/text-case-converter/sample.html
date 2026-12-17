@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<title>New post · Demo Social Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 0; font: 16px/1.5 Georgia, "Times New Roman", serif; color: #1f2937; background: #f5f3ef; }
+  .top { background: #134e4a; color: #fff; padding: 12px 28px; font: 600 18px/1.2 system-ui, Arial, sans-serif; }
+  .top small { font-weight: 400; opacity: .8; margin-left: 10px; }
+  main { display: grid; grid-template-columns: 1fr 330px; gap: 24px; max-width: 1180px; margin: 22px auto; padding: 0 28px; }
+  .card { background: #fff; border-radius: 10px; padding: 18px 22px; box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 18px; }
+  label { display: block; font: 600 13px/1.4 system-ui, Arial, sans-serif; color: #374151; margin: 10px 0 4px; }
+  input, textarea { width: 100%; box-sizing: border-box; font: 16px/1.45 system-ui, Arial, sans-serif; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; }
+  textarea { height: 96px; resize: vertical; }
+  #draft { min-height: 90px; border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; font: 16px/1.5 system-ui, Arial, sans-serif; }
+  #draft p { margin: 0 0 6px; }
+  h2 { font: 700 15px/1.3 system-ui, Arial, sans-serif; margin: 0 0 6px; color: #134e4a; }
+  .brief p { margin: 0 0 8px; font-size: 15px; }
+  .row { display: flex; gap: 12px; } .row > div { flex: 1; }
+  .count { font: 12px system-ui, Arial, sans-serif; color: #6b7280; text-align: right; margin-top: 2px; }
+  iframe { width: 100%; height: 70px; border: 1px solid #cbd5e1; border-radius: 6px; }
+</style>
+</head>
+<body>
+<div class="top">Demo Social Studio <small>new post</small></div>
+<main>
+  <section>
+    <div class="card">
+      <label for="headline">Post title</label>
+      <input id="headline" type="text" value="the 10 best monsoon getaways in kerala for 2026">
+      <label for="caption">Caption</label>
+      <textarea id="caption">MONSOON IS HERE AND THE BACKWATERS ARE CALLING. book your houseboat before the rush.
+tag a friend who needs a break! #MonsoonMagic</textarea>
+      <div class="count"><span id="count">130</span> / 280 characters · changes seen by the page: <span id="edits">0</span></div>
+      <label id="draftLabel">Blog intro</label>
+      <div id="draft" contenteditable="true" aria-labelledby="draftLabel" aria-label="Blog intro"><p>WHY WE LOVE THE RAINS: green hills, <b>QUIET BEACHES</b> and <a href="https://travel.example.com/offers">CHEAPER STAYS</a>.</p><p>READ ON FOR OUR TOP PICKS.</p></div>
+      <div class="row">
+        <div><label for="slug">Short link (read-only)</label><input id="slug" type="text" readonly value="Studio.Example.com/P/MONSOON"></div>
+        <div><label for="pw">Account password</label><input id="pw" type="password" value="Secret Pass 1"></div>
+      </div>
+      <label for="ad">Ad text (embedded editor)</label>
+      <iframe id="ad" title="Ad text" srcdoc="<body style='margin:6px;font:15px system-ui,Arial,sans-serif'><input id='adline' aria-label='Ad line' style='width:95%;font:15px system-ui;border:0' value='limited offer: free breakfast with every booking'></body>"></iframe>
+    </div>
+  </section>
+  <aside>
+    <div class="card brief">
+      <h2>Client brief</h2>
+      <p id="brief">please keep headlines in title case and captions in sentence case. AVOID ALL CAPS IN THE FIRST LINE.</p>
+      <p>Deadline: Friday, 5 p.m.</p>
+    </div>
+  </aside>
+</main>
+<script>
+  // The demo page's own listener, like a social site's character counter.
+  const cap = document.getElementById('caption');
+  let edits = 0;
+  cap.addEventListener('input', () => { edits++; document.getElementById('count').textContent = cap.value.length; document.getElementById('edits').textContent = edits; });
+</script>
+</body>
+</html>

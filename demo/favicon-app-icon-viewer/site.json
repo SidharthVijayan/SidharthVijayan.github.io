@@ -1,0 +1,20 @@
+{
+  "tidepool.example.com/menu/": ["demo.html", "text/html; charset=utf-8"],
+  "tidepool.example.com/about/": ["clean.html", "text/html; charset=utf-8"],
+  "tidepool.example.com/favicon.ico": ["favicon.ico", "image/x-icon"],
+  "tidepool.example.com/site.webmanifest": ["site.webmanifest", "application/manifest+json"],
+  "tidepool.example.com/about/about.webmanifest": ["about.webmanifest", "application/manifest+json"],
+  "tidepool.example.com/icons/favicon-32.png": ["icons/favicon-32.png", "image/png"],
+  "tidepool.example.com/icons/logo.svg": ["icons/logo.svg", "image/svg+xml"],
+  "tidepool.example.com/icons/apple-touch-icon-120.png": ["icons/apple-touch-icon-120.png", "image/png"],
+  "tidepool.example.com/icons/safari-pinned-tab.svg": ["icons/safari-pinned-tab.svg", "image/svg+xml"],
+  "tidepool.example.com/icons/android-192.png": ["icons/android-192.png", "image/png"],
+  "tidepool.example.com/icons/android-512.png": ["icons/android-512.png", "image/png"],
+  "tidepool.example.com/icons/badge-96.webp": ["icons/badge-96.webp", "image/webp"],
+  "tidepool.example.com/about/icons/apple-touch-icon.png": ["icons/apple-touch-icon.png", "image/png"],
+  "tidepool.example.com/about/icons/icon-192.png": ["icons/icon-192.png", "image/png"],
+  "tidepool.example.com/about/icons/icon-512.png": ["icons/icon-512.png", "image/png"],
+  "tidepool.example.com/about/icons/icon-maskable-512.png": ["icons/icon-maskable-512.png", "image/png"],
+  "cdn.example.net/tidepool/icon-192.png": ["icons/cdn-icon-192.png", "image/png"],
+  "plain.example.org/notes/": ["bare.html", "text/html; charset=utf-8"]
+}

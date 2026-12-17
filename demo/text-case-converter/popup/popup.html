@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text Case Converter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Text Case Converter</h1>
+  </header>
+  <p id="status" class="muted" role="status">Reading the selection…</p>
+  <p id="source" class="muted"></p>
+  <div id="modes" role="group" aria-label="Change the case">
+    <button id="upperBtn" type="button" data-mode="upper" disabled><span class="k">U</span>UPPERCASE</button>
+    <button id="lowerBtn" type="button" data-mode="lower" disabled><span class="k">L</span>lowercase</button>
+    <button id="titleBtn" type="button" data-mode="title" disabled><span class="k">T</span>Title Case</button>
+    <button id="sentenceBtn" type="button" data-mode="sentence" disabled><span class="k">S</span>Sentence case</button>
+    <button id="capitalizeBtn" type="button" data-mode="capitalize" disabled><span class="k">C</span>Capitalize Each Word</button>
+  </div>
+  <label class="opt"><input id="keepCaps" type="checkbox" checked> Keep words written with capitals inside (NASA, SEO, iPhone)</label>
+  <div id="before" class="box" hidden><span class="lab">Before</span><span id="beforeText"></span></div>
+  <div id="after" class="box" hidden><span class="lab">After</span><span id="afterText"></span></div>
+  <div id="toolbar">
+    <button id="copyBtn" class="primary" type="button" disabled>Copy result</button>
+    <button id="undoBtn" type="button" hidden>Undo</button>
+  </div>
+  <details id="typeBox">
+    <summary>Convert other text</summary>
+    <textarea id="own" rows="3" placeholder="Type or paste text here, then choose a case"></textarea>
+  </details>
+  <p id="hint" class="muted small">Press U, L, T, S or C to choose. In text boxes, Ctrl+Z on the page also undoes the change. You can give this a keyboard shortcut at chrome://extensions/shortcuts.</p>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

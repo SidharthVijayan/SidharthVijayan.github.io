@@ -1,0 +1,12 @@
+{
+  "name": "Tidepool Tea House",
+  "short_name": "Tidepool",
+  "start_url": "/menu/",
+  "display": "standalone",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icons/android-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/android-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/badge-96.webp", "sizes": "96x96", "type": "image/png" }
+  ]
+}

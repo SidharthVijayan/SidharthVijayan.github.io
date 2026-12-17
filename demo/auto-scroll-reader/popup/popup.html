@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto-Scroll Reader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Auto-Scroll Reader</h1>
+  </header>
+  <p id="status" class="muted" role="status">Checking this page…</p>
+  <fieldset id="speedSet">
+    <legend>Speed <strong id="speedOut">40 px/s</strong></legend>
+    <input type="range" id="speed" min="0" max="19" step="1" value="6" aria-label="Scrolling speed">
+    <div class="scale muted"><span>Slow reading</span><span>Skimming</span></div>
+  </fieldset>
+  <label class="opt"><input type="checkbox" id="bar"> Show the on-page control (slower, pause, faster, stop)</label>
+  <label class="opt"><input type="checkbox" id="countdown"> Count down 3 seconds before scrolling starts (teleprompter)</label>
+  <div id="toolbar">
+    <button id="toggleBtn" class="primary" type="button" disabled>Start scrolling</button>
+    <button id="stopBtn" type="button" disabled>Stop</button>
+  </div>
+  <footer class="muted">On the page: Space pauses and resumes, ↑ faster, ↓ slower, Esc stops. Scrolling by hand is fine; it carries on from there. Nothing on the page is changed, choices are not saved and nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

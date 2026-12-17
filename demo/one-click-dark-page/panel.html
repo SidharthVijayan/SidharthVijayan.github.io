@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>One-Click Dark Page demo control</title>
+<style>
+body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#1b1f2e;color:#e8ebff;padding:18px}
+h2{margin:0 0 8px;font-size:17px}
+button{font:600 15px system-ui;padding:10px 16px;border-radius:8px;border:0;background:#7c8cff;color:#0b0e1a;cursor:pointer;margin:8px 0}
+.s{display:inline-block;padding:2px 10px;border-radius:999px;background:#3a3f5c;font-weight:600}
+.s.on{background:#312e81;color:#fff}
+p{color:#c3c8ea}
+</style></head><body>
+<h2>One-Click Dark Page</h2>
+<p>In Chrome this extension has no popup. You click its toolbar button, or press Alt+Shift+D, and the page you are on turns dark. Click again to turn it back.</p>
+<button type="button" id="toggleBtn">Make this page dark</button>
+<p>Sample page: <span class="s" id="state">Normal</span></p>
+<p id="detail"></p>
+<p>Photos, videos and photo banners keep their normal colours. Nothing is saved or sent anywhere.</p>
+<script src="../_shared/chrome-shim.js"></script>
+<script src="panel.js"></script>
+</body></html>

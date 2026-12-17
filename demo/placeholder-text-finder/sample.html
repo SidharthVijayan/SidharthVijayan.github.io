@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autumn menu | Harbour &amp; Bean (demo)</title>
+<meta name="description" content="Page description goes here. Seasonal drinks and bakes from Harbour &amp; Bean.">
+<meta property="og:title" content="Autumn menu | Harbour &amp; Bean">
+<style>
+body{margin:0;font:17px/1.6 Georgia,"Times New Roman",serif;color:#2b2118;background:#fbf7f0}
+header{background:#2b2118;color:#fbf7f0;padding:14px 40px;display:flex;align-items:center;gap:28px}
+header a{color:#fbf7f0;text-decoration:none;font:15px system-ui,Arial,sans-serif}
+.logo{font:700 20px Georgia,serif;margin-right:auto}
+main{max-width:900px;margin:0 auto;padding:24px 40px 40px}
+h1{font-size:40px;margin:10px 0 6px}
+h2{font-size:24px;margin:28px 0 6px}
+.hero{display:flex;gap:24px;align-items:center}
+.hero img{width:300px;height:200px;border-radius:10px;background:#d6c7b0}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:4px 30px;padding:0;list-style:none}
+.menu li{display:flex;justify-content:space-between;border-bottom:1px dotted #b9a68c}
+.note{display:none}
+blockquote{margin:12px 0;padding:10px 16px;background:#f1e7d8;border-left:4px solid #a16207;font-style:italic}
+.team{display:flex;gap:20px}
+.card{background:#fff;border-radius:8px;padding:10px 14px;flex:1}
+footer{background:#efe6d8;padding:16px 40px;font:14px system-ui,Arial,sans-serif}
+footer a{color:#7c2d12}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">Harbour &amp; Bean</span>
+  <a href="#" aria-expanded="false">Menu</a>
+  <a href="/visit/">Visit</a>
+  <a href="javascript:void(0)">Gift cards</a>
+  <a href="http://localhost:3000/order">Order online</a>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <h1>The autumn menu is here</h1>
+      <p>Welcome back, {{ customer.first_name }}! Spiced drinks, warm bakes and a new single-origin roast, from 1 October.</p>
+      <p><a href="#">Read more</a> · <a href="#hours">Opening hours</a></p>
+    </div>
+    <img src="https://via.placeholder.com/600x400?text=Autumn+menu" alt="Placeholder image" width="300" height="200">
+  </div>
+  <h2>Our story</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+  <p class="note">FIXME: check bun prices with the bakery</p>
+  <p>TODO: confirm the Sunday opening time with Priya.</p>
+  <h2>On the menu</h2>
+  <ul class="menu">
+    <li><span>Pumpkin spice latte</span><span>$4.80</span></li>
+    <li><span>Maple oat flat white</span><span>$XX.XX</span></li>
+    <li><span>Cardamom bun</span><span>$3.20</span></li>
+    <li><span>Filter coffee, 12.5% off with your own cup</span><span>$2.60</span></li>
+  </ul>
+  <p>Loyalty members: you have <b>NaN</b> points to spend this season.</p>
+  <h2>Latte art night</h2>
+  <p>Join our baristas for a free evening class. Date TBD, places limited to 20.</p>
+  <blockquote>[INSERT TESTIMONIAL HERE]<br>— Jane Doe, regular since 2019</blockquote>
+  <h2>The team</h2>
+  <div class="team">
+    <div class="card"><b>Priya Menon</b><br>Head roaster since 2014</div>
+    <div class="card"><b>Firstname Lastname</b><br>Pastry chef</div>
+  </div>
+  <h2 id="hours">Visit us</h2>
+  <p>Open daily 7:30 to 19:00. Call us on (555) 555-0142 or +91 487 233 4410, or write to hello@harbourbrew.example.com.</p>
+  <p><a href="mailto:test@example.com">Email the events team</a> · <a href="tel:+15555550142">Call the roastery</a> · <a href="https://staging.harbourbrew.example.com/wholesale/">Wholesale</a> · <a href="https://www.example.com/">Partner cafés</a></p>
+  <img src="/img/placeholder-hero.jpg" alt="Our café on the harbour" width="300" height="120">
+</main>
+<footer>
+  © 2026 Harbour &amp; Bean · <a href="/privacy/">Privacy</a> · <a href="/visit/">Find us</a> · Built with <code>{{ site.generator }}</code>
+</footer>
+</body>
+</html>

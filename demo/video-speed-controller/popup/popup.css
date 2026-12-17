@@ -1,0 +1,34 @@
+:root {
+  --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #94a3b8;
+  --accent: #7c3aed; --accent2: #a78bfa; --good: #22c55e; --warn: #f59e0b; --bad: #ef4444;
+}
+* { box-sizing: border-box; }
+body { margin: 0; width: 380px; padding: 12px; font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: var(--bg); color: var(--text); }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+h1 { font-size: 15px; margin: 0; }
+button { font: inherit; border: 0; border-radius: 6px; cursor: pointer; padding: 6px 10px; background: var(--card); color: var(--text); }
+button:hover:not(:disabled) { filter: brightness(1.2); }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; }
+.muted { color: var(--muted); font-size: 12px; }
+.small { font-size: 11px; }
+.good { color: var(--good); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+#status { min-height: 18px; margin: 4px 0 8px; font-size: 13px; }
+#dial { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 2px 0 8px; }
+#dial button { width: 38px; height: 38px; font-size: 24px; font-weight: 700; border-radius: 19px; border: 1px solid #334155; padding: 0; }
+#speed { min-width: 120px; text-align: center; font: 800 34px/1 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: #fff; }
+#presets { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 8px; }
+#presets button { padding: 6px 0; font-weight: 600; border: 1px solid #334155; }
+#presets button.on { background: var(--accent); border-color: var(--accent2); color: #fff; }
+#customForm { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+#customForm label { font-size: 12px; color: #cbd5e1; white-space: nowrap; }
+#custom { flex: 1; min-width: 0; font: inherit; background: #f8fafc; color: #0f172a; border-radius: 6px; border: 1px solid #334155; padding: 5px 8px; }
+#customBtn { background: var(--accent); color: #fff; font-weight: 600; }
+#saved { min-height: 14px; margin: 2px 0 6px; }
+#list { list-style: none; margin: 0 0 6px; padding: 0; max-height: 112px; overflow-y: auto; }
+#list li { background: var(--card); border-radius: 6px; padding: 4px 8px; margin-bottom: 3px; font-size: 12px; }
+#list li.more { background: none; color: var(--muted); padding: 0 8px; }
+#opts label { display: flex; gap: 6px; align-items: center; font-size: 12px; color: #cbd5e1; margin: 2px 0; }
+#opts b { color: #fff; font-family: ui-monospace, Consolas, monospace; }
+#toolbar { display: flex; gap: 8px; margin: 6px 0; }
+#hint { margin: 6px 0 0; }

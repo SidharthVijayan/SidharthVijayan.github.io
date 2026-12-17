@@ -880,5 +880,444 @@
     "approved": true,
     "demo": "demo/keyword-density-checker/",
     "thumb": "assets/thumbs/keyword-density-checker.png"
+  },
+  {
+    "slug": "placeholder-text-finder",
+    "name": "Placeholder Text Finder",
+    "summary": "Find leftover lorem ipsum, TODO notes, unfilled {{tags}}, test emails and phone numbers, and dummy links before a page goes live.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 17,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/placeholder-text-finder/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/placeholder-text-finder.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/placeholder-text-finder/",
+    "thumb": "assets/thumbs/placeholder-text-finder.png"
+  },
+  {
+    "slug": "multi-word-highlighter",
+    "name": "Multi-Word Highlighter",
+    "summary": "Highlight several words or phrases on a page at once, each in its own colour, with a count for each and next/previous jumps.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 11,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/multi-word-highlighter/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/multi-word-highlighter.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/multi-word-highlighter/",
+    "thumb": "assets/thumbs/multi-word-highlighter.png"
+  },
+  {
+    "slug": "time-zone-converter",
+    "name": "Time Zone Converter",
+    "summary": "Right-click a time like \"3 PM EST\" or \"14:00 GMT\" to see it in your own time zone and the cities you choose.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "contextMenus",
+      "storage"
+    ],
+    "tests": 18,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/time-zone-converter/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/time-zone-converter.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/time-zone-converter/",
+    "thumb": "assets/thumbs/time-zone-converter.png"
+  },
+  {
+    "slug": "page-qr-code",
+    "name": "Page QR Code",
+    "summary": "Show a QR code for the page you are on, made inside your browser, to open it on your phone. Download it as PNG or SVG.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab"
+    ],
+    "tests": 17,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/page-qr-code/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/page-qr-code.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/page-qr-code/",
+    "thumb": "assets/thumbs/page-qr-code.png"
+  },
+  {
+    "slug": "text-case-converter",
+    "name": "Text Case Converter",
+    "summary": "Change selected text in any text box to UPPERCASE, lowercase, Title Case or Sentence case, right where you type, with undo.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 16,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/text-case-converter/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/text-case-converter.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/text-case-converter/",
+    "thumb": "assets/thumbs/text-case-converter.png"
+  },
+  {
+    "slug": "video-speed-controller",
+    "name": "Video Speed Controller",
+    "summary": "Set the speed of videos on a page from 0.25x to 4x, with S, D and R keys and a small speed badge on the video.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 16,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/video-speed-controller/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/video-speed-controller.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/video-speed-controller/",
+    "thumb": "assets/thumbs/video-speed-controller.png"
+  },
+  {
+    "slug": "favicon-app-icon-viewer",
+    "name": "Favicon & App Icon Viewer",
+    "summary": "See a page's favicon, Apple touch icons and web app manifest icons with their real sizes, and spot missing or wrong-size ones.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 14,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/favicon-app-icon-viewer/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/favicon-app-icon-viewer.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/favicon-app-icon-viewer/",
+    "thumb": "assets/thumbs/favicon-app-icon-viewer.png"
+  },
+  {
+    "slug": "unit-converter",
+    "name": "Unit Converter",
+    "summary": "Right-click a measurement like \"5 ft 11 in\", \"180 lb\", \"25 \u00b0C\" or \"3 cups\" to see it in metric or US/imperial units.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "contextMenus",
+      "storage"
+    ],
+    "tests": 24,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/unit-converter/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/unit-converter.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/unit-converter/",
+    "thumb": "assets/thumbs/unit-converter.png"
+  },
+  {
+    "slug": "json-formatter",
+    "name": "JSON Formatter",
+    "summary": "Right-click selected JSON (or paste it) to pretty-print it, find syntax errors by line and column, minify it and copy it.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "contextMenus",
+      "storage"
+    ],
+    "tests": 23,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/json-formatter/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/json-formatter.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/json-formatter/",
+    "thumb": "assets/thumbs/json-formatter.png"
+  },
+  {
+    "slug": "base64-url-encoder-decoder",
+    "name": "Base64 & URL Encoder/Decoder",
+    "summary": "Right-click selected text (or paste it) to encode or decode Base64, URL encoding or HTML entities, and copy the result.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "contextMenus",
+      "storage"
+    ],
+    "tests": 25,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/base64-url-encoder-decoder/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/base64-url-encoder-decoder.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/base64-url-encoder-decoder/",
+    "thumb": "assets/thumbs/base64-url-encoder-decoder.png"
+  },
+  {
+    "slug": "percentage-calculator",
+    "name": "Percentage Calculator",
+    "summary": "Right-click a number or price to see X% of it, the % change to another number, and the price with GST or VAT added or removed.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "contextMenus",
+      "storage"
+    ],
+    "tests": 21,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/percentage-calculator/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/percentage-calculator.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/percentage-calculator/",
+    "thumb": "assets/thumbs/percentage-calculator.png"
+  },
+  {
+    "slug": "date-difference-calculator",
+    "name": "Date Difference Calculator",
+    "summary": "Right-click a date to see its weekday, how many days, weeks and months until or since it, and add or subtract days.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "contextMenus",
+      "storage"
+    ],
+    "tests": 23,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/date-difference-calculator/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/date-difference-calculator.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/date-difference-calculator/",
+    "thumb": "assets/thumbs/date-difference-calculator.png"
+  },
+  {
+    "slug": "screen-colour-picker",
+    "name": "Screen Colour Picker",
+    "summary": "Pick the colour of any pixel with Chrome's eyedropper and copy it as HEX, RGB or HSL. Keeps your recent picks.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "storage"
+    ],
+    "tests": 13,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/screen-colour-picker/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/screen-colour-picker.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/screen-colour-picker/",
+    "thumb": "assets/thumbs/screen-colour-picker.png"
+  },
+  {
+    "slug": "pixel-ruler",
+    "name": "Pixel Ruler",
+    "summary": "Drag on any page to measure distances and element sizes in pixels, with snapping to element edges. Changes nothing.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 17,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/pixel-ruler/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/pixel-ruler.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/pixel-ruler/",
+    "thumb": "assets/thumbs/pixel-ruler.png"
+  },
+  {
+    "slug": "auto-scroll-reader",
+    "name": "Auto-Scroll Reader",
+    "summary": "Scrolls the page at a steady speed you set, for hands-free reading or a simple teleprompter. Space pauses, arrows adjust.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 18,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/auto-scroll-reader/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/auto-scroll-reader.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/auto-scroll-reader/",
+    "thumb": "assets/thumbs/auto-scroll-reader.png"
+  },
+  {
+    "slug": "one-click-dark-page",
+    "name": "One-Click Dark Page",
+    "summary": "Makes the page you're on dark with one click, while photos and videos keep their normal colours. Click again to undo.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "tests": 14,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/one-click-dark-page/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/one-click-dark-page.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/one-click-dark-page/",
+    "thumb": "assets/thumbs/one-click-dark-page.png"
+  },
+  {
+    "slug": "noisy-tab-finder",
+    "name": "Noisy Tab Finder",
+    "summary": "See which tabs are playing sound, jump to one, or mute and unmute them from one list. The badge counts the noisy tabs.",
+    "stack": [
+      "Manifest V3",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "permissions": [
+      "tabs"
+    ],
+    "tests": 12,
+    "privacy": "https://sidharthvijayan.github.io/codeforge-privacy/noisy-tab-finder/",
+    "store": null,
+    "repo": null,
+    "screenshot": "assets/shots/noisy-tab-finder.png",
+    "status": "coming",
+    "tags": [
+      "pipeline"
+    ],
+    "approved": true,
+    "demo": "demo/noisy-tab-finder/",
+    "thumb": "assets/thumbs/noisy-tab-finder.png"
   }
 ]

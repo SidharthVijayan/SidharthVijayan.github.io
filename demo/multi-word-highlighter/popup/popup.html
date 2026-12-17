@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multi-Word Highlighter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Multi-Word Highlighter</h1>
+  </header>
+  <label for="terms" class="muted">Words or phrases: one per line, or separated by commas</label>
+  <textarea id="terms" rows="4" spellcheck="false" placeholder="climate change&#10;coral, reef&#10;&quot;Smith, 2019&quot;"></textarea>
+  <div id="opts">
+    <label><input type="checkbox" id="matchCase"> Match case</label>
+    <label><input type="checkbox" id="wholeWord"> Whole words only</label>
+  </div>
+  <div id="actions">
+    <button id="goBtn" class="primary" type="button" disabled>Highlight</button>
+    <button id="clearBtn" type="button" disabled>Clear</button>
+  </div>
+  <p id="status" class="muted" role="status">Opening…</p>
+  <div id="allRow" class="row all" hidden>
+    <span class="term">All terms</span><span class="pos" id="allPos"></span>
+    <button type="button" class="nav" id="allPrev" title="Previous match (any term)" aria-label="Previous match, any term">‹</button>
+    <button type="button" class="nav" id="allNext" title="Next match (any term)" aria-label="Next match, any term">›</button>
+  </div>
+  <ul id="list" aria-label="Count for each term"></ul>
+  <div id="toolbar">
+    <button id="copyBtn" type="button" disabled>Copy counts</button>
+  </div>
+  <footer class="muted">Runs only when you click. Highlights are painted over the page without changing it; reload or Clear removes them. Your list is kept on this computer only. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

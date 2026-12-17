@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<title>Plans and pricing | Juniper Studio (demo)</title>
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { font: 16px/1.5 Georgia, "DejaVu Serif", serif; color: #1f2937; background: #f8fafc; height: 2000px; position: relative; }
+  #nav { position: absolute; left: 0; top: 0; width: 100%; height: 64px; background: #134e4a; }
+  #logo { position: absolute; left: 120px; top: 16px; width: 140px; height: 32px; background: #5eead4; border-radius: 6px; }
+  .plan { position: absolute; top: 140px; width: 300px; height: 360px; background: #fff; border: 0; box-shadow: 0 1px 0 #e2e8f0; }
+  #basic { left: 120px; }
+  #pro { left: 460px; background: #ecfeff; }
+  .plan h2 { position: absolute; left: 24px; top: 24px; width: 252px; height: 32px; margin: 0; font-size: 24px; line-height: 32px; }
+  .plan p { position: absolute; left: 24px; top: 72px; width: 252px; height: 96px; margin: 0; }
+  .cta { position: absolute; left: 40px; top: 280px; width: 220px; height: 48px; border: 0; border-radius: 8px; background: #0f766e; color: #fff; font: 600 16px/48px Arial, sans-serif; padding: 0; }
+  #note { position: absolute; left: 120px; top: 540px; width: 640px; height: 48px; margin: 0; color: #475569; }
+  #footer { position: absolute; left: 0; top: 1700px; width: 100%; height: 120px; background: #e2e8f0; }
+</style>
+</head>
+<body>
+  <div id="nav"><div id="logo"></div></div>
+  <div class="plan" id="basic"><h2>Basic</h2><p>For one person keeping a small portfolio online. Two projects, simple pages and a contact form.</p><button class="cta" id="start">Start free</button></div>
+  <div class="plan" id="pro"><h2>Studio</h2><p>For small teams: unlimited projects, shared assets, client review links and priority support.</p><button class="cta" id="buy">Choose Studio</button></div>
+  <p id="note">Prices are examples on a demo page made for testing; nothing here is for sale.</p>
+  <div id="footer"></div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+::highlight(mwh-0) { background-color: #ffe066; color: #111111; }
+::highlight(mwh-1) { background-color: #8ce99a; color: #111111; }
+::highlight(mwh-2) { background-color: #a5d8ff; color: #111111; }
+::highlight(mwh-3) { background-color: #fcc2d7; color: #111111; }
+::highlight(mwh-4) { background-color: #ffc078; color: #111111; }
+::highlight(mwh-5) { background-color: #d0bfff; color: #111111; }
+::highlight(mwh-6) { background-color: #63e6be; color: #111111; }
+::highlight(mwh-7) { background-color: #ffa8a8; color: #111111; }
+::highlight(mwh-8) { background-color: #c0eb75; color: #111111; }
+::highlight(mwh-9) { background-color: #ced4da; color: #111111; }
+::highlight(mwh-cur) { background-color: #e8590c; color: #ffffff; text-decoration: underline 2px #7a2e00; }

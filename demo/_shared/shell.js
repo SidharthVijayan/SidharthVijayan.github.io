@@ -9,6 +9,7 @@
     popupLoaded = false;
     popup.onload = () => { popupLoaded = true; maybeAutorun(); };
     if (mode === 'editor') popup.src = 'editor/editor.html#demo';
+    else if (mode === 'dark') popup.src = 'panel.html';
     else popup.src = 'popup/popup.html';
   }
 
@@ -58,6 +59,10 @@
   });
 
   function seedSessionFromSample() {
+    if (document.body.dataset.seed) {
+      window.__demoSessionLast = { text: document.body.dataset.seed, at: Date.now(), source: 'selection' };
+      return;
+    }
     if (document.body.dataset.session !== 'sample') return;
     try {
       const doc = sample.contentDocument;
@@ -169,6 +174,12 @@
   document.getElementById('runAgain').addEventListener('click', () => {
     if (mode === 'editor') {
       prepareCapture().then(loadPopup);
+      return;
+    }
+    if (mode === 'dark' || mode === 'tabs') {
+      sample.removeAttribute('srcdoc');
+      sample.src = 'sample.html';
+      sample.addEventListener('load', () => { afterSampleLoad().then(loadPopup); }, { once: true });
       return;
     }
     const doc = popup.contentDocument;

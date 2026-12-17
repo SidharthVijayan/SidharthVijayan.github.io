@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JSON Formatter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>JSON Formatter</h1>
+  </header>
+  <p id="source" class="muted small">Select JSON on a page, right-click it and choose "Format as JSON". Or paste it below.</p>
+  <label for="text" class="lbl">JSON <span class="muted">(you can edit or paste)</span></label>
+  <textarea id="text" rows="4" spellcheck="false" placeholder='For example: {"name": "Asha", "tags": ["tea", "books"], "age": 31}'></textarea>
+  <section id="result" aria-label="Result" aria-live="polite">
+    <div id="summary" class="readas"></div>
+    <div id="errorBox" hidden>
+      <p id="errorMsg"></p>
+      <pre id="snippet"></pre>
+      <button id="gotoBtn" type="button">Show in box</button>
+    </div>
+    <pre id="output" tabindex="0" aria-label="Formatted JSON"></pre>
+  </section>
+  <p id="note" class="muted small"></p>
+  <div id="controls">
+    <div class="seg" role="group" aria-label="View">
+      <button id="formatBtn" type="button" aria-pressed="true">Format</button>
+      <button id="minifyBtn" type="button" aria-pressed="false">Minify</button>
+    </div>
+    <button id="copyBtn" class="primary" type="button">Copy</button>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <details id="settingsBox">
+    <summary>Settings</summary>
+    <fieldset>
+      <legend>Indent with</legend>
+      <label class="check"><input id="ind2" name="indent" type="radio" value="2"> 2 spaces</label>
+      <label class="check"><input id="ind4" name="indent" type="radio" value="4"> 4 spaces</label>
+      <label class="check"><input id="indTab" name="indent" type="radio" value="tab"> Tabs</label>
+    </fieldset>
+    <label class="check"><input id="sortKeys" type="checkbox"> Sort keys A–Z</label>
+  </details>
+  <footer class="muted">Works offline in your browser. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

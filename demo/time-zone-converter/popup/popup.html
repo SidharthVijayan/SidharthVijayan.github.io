@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Time Zone Converter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Time Zone Converter</h1>
+  </header>
+  <p id="source" class="muted small">Select a time on a page, right-click it and choose "Convert … to my time". Or type one below.</p>
+  <label for="text" class="lbl">Time to convert <span class="muted">(you can edit or type)</span></label>
+  <textarea id="text" rows="1" spellcheck="false" placeholder="For example: 3 PM EST, 14:00 GMT, 9:30am PT on Friday"></textarea>
+  <section id="result" aria-label="Converted times" aria-live="polite">
+    <div id="readAs" class="readas"></div>
+    <div id="rel" class="muted small"></div>
+    <ul id="rows"></ul>
+    <p id="alt" class="alt"></p>
+  </section>
+  <p id="note" class="muted small"></p>
+  <div id="controls">
+    <button id="copyBtn" class="primary" type="button">Copy times</button>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <details id="settingsBox">
+    <summary>Cities and clock</summary>
+    <ul id="cityList"></ul>
+    <div class="add">
+      <label for="addCity" class="sr">Add a city</label>
+      <select id="addCity"></select>
+      <button id="addBtn" type="button">Add</button>
+    </div>
+    <label class="check"><input id="hour24" type="checkbox"> 24-hour clock</label>
+    <p id="cityNote" class="muted small"></p>
+  </details>
+  <footer class="muted">Uses your browser's own time zone data. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

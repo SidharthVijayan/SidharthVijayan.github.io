@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Screen Colour Picker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Screen Colour Picker</h1>
+  </header>
+  <button id="pickBtn" class="primary pick" type="button">Pick a colour</button>
+  <p id="how" class="muted small">Click the button, then click any pixel you can see. Press Esc to cancel.</p>
+  <section id="result" aria-label="Colour" aria-live="polite">
+    <div id="swatch" class="swatch"><span id="swatchHex"></span><span id="name" class="name"></span></div>
+    <ul class="rows">
+      <li><span class="label">HEX</span><code id="hexVal"></code><button id="copyHex" type="button" class="copy">Copy</button></li>
+      <li><span class="label">RGB</span><code id="rgbVal"></code><button id="copyRgb" type="button" class="copy">Copy</button></li>
+      <li><span class="label">HSL</span><code id="hslVal"></code><button id="copyHsl" type="button" class="copy">Copy</button></li>
+    </ul>
+  </section>
+  <p id="empty" class="muted small">No colour yet. Pick one, or type one below.</p>
+  <label class="lbl" for="typed">Or type a colour <span class="muted">(HEX, rgb(), hsl() or a CSS name)</span></label>
+  <input id="typed" type="text" autocomplete="off" spellcheck="false" placeholder="#1e90ff, rgb(30, 144, 255), tomato">
+  <p id="typedNote" class="muted small"></p>
+  <div class="head"><span class="lbl">Recent picks</span><button id="clearBtn" type="button" class="link">Clear history</button></div>
+  <div id="history" role="group" aria-label="Recent picks, click one to show it again"></div>
+  <p id="historyEmpty" class="muted small">Your last 16 picks will appear here.</p>
+  <div class="setrow">
+    <label for="autoCopy">After picking, copy</label>
+    <select id="autoCopy"><option value="hex">HEX</option><option value="rgb">RGB</option><option value="hsl">HSL</option><option value="off">nothing</option></select>
+    <label class="check"><input id="upper" type="checkbox"> Uppercase HEX</label>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <footer class="muted">Works offline in your browser. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

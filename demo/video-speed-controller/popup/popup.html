@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Speed Controller</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Video Speed Controller</h1>
+  </header>
+  <p id="status" class="muted" role="status">Looking for videos…</p>
+  <div id="dial">
+    <button id="slowerBtn" type="button" aria-label="Slower (S)" disabled>−</button>
+    <output id="speed" aria-live="polite">1×</output>
+    <button id="fasterBtn" type="button" aria-label="Faster (D)" disabled>+</button>
+  </div>
+  <div id="presets" role="group" aria-label="Choose a speed">
+    <button type="button" data-rate="0.5" disabled>0.5×</button>
+    <button type="button" data-rate="0.75" disabled>0.75×</button>
+    <button type="button" data-rate="1" disabled>1×</button>
+    <button type="button" data-rate="1.25" disabled>1.25×</button>
+    <button type="button" data-rate="1.5" disabled>1.5×</button>
+    <button type="button" data-rate="1.75" disabled>1.75×</button>
+    <button type="button" data-rate="2" disabled>2×</button>
+    <button type="button" data-rate="2.5" disabled>2.5×</button>
+    <button type="button" data-rate="3" disabled>3×</button>
+    <button type="button" data-rate="4" disabled>4×</button>
+  </div>
+  <form id="customForm">
+    <label for="custom">Other speed</label>
+    <input id="custom" type="text" inputmode="decimal" placeholder="0.25 to 4, e.g. 1.35" autocomplete="off" disabled>
+    <button id="customBtn" type="submit" disabled>Set</button>
+  </form>
+  <p id="saved" class="muted small"></p>
+  <ul id="list"></ul>
+  <div id="opts">
+    <label><input id="keysOpt" type="checkbox" checked disabled> Keys on this page: <b>S</b> slower, <b>D</b> faster, <b>R</b> 1× and back</label>
+    <label><input id="holdOpt" type="checkbox" checked disabled> Keep my speed if the site changes it</label>
+    <label><input id="alwaysOpt" type="checkbox" disabled> Always show the speed badge on the video</label>
+  </div>
+  <div id="toolbar">
+    <button id="offBtn" type="button" disabled>Turn off on this page</button>
+  </div>
+  <p id="hint" class="muted small">Lasts until this page reloads or you leave it; nothing is saved. Set a shortcut at chrome://extensions/shortcuts.</p>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

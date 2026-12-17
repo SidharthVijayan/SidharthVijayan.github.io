@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<title>A slow evening on the backwaters (demo article)</title>
+<style>
+  body { margin: 0; font: 18px/1.65 Georgia, "Times New Roman", serif; color: #1f2328; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 12px 40px; border-bottom: 1px solid #e5e7eb; }
+  header .search { display: flex; align-items: center; gap: 6px; border: 1px solid #d1d5db; border-radius: 20px; padding: 4px 12px; font: 14px system-ui, sans-serif; }
+  header .search input { border: 0; outline: 0; font: inherit; width: 160px; }
+  nav a { font: 15px system-ui, sans-serif; margin-left: 18px; color: #1d4ed8; text-decoration: none; }
+  .hero { height: 260px; background: url(banner.jpg) center/cover; display: flex; align-items: flex-end; padding: 24px 40px; color: #fff; }
+  .hero h1 { margin: 0; font-size: 40px; text-shadow: 0 2px 6px rgba(0,0,0,.35); }
+  main { max-width: 760px; margin: 0 auto; padding: 18px 40px 80px; }
+  .meta { color: #6b7280; font: 14px system-ui, sans-serif; }
+  a { color: #1d4ed8; }
+  figure { margin: 26px 0; }
+  figure img, video { width: 100%; display: block; border-radius: 6px; }
+  figcaption { color: #6b7280; font: 14px system-ui, sans-serif; margin-top: 6px; }
+  .note { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 10px 16px; border-radius: 4px; }
+  pre { background: #f3f4f6; padding: 12px 16px; border-radius: 6px; font: 14px/1.5 ui-monospace, monospace; }
+  iframe { width: 100%; height: 120px; border: 1px solid #e5e7eb; border-radius: 6px; }
+  button { font: 15px system-ui, sans-serif; padding: 8px 14px; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<header>
+  <img id="logo" src="logo.svg" alt="Evening Post (demo)" width="160" height="40">
+  <label class="search"><img id="searchIcon" src="search-icon.png" alt="" width="18" height="18"><input id="q" placeholder="Search the demo site"></label>
+  <nav><a href="#">Travel</a><a href="#">Food</a><a href="#">Culture</a></nav>
+</header>
+<div class="hero" id="hero"><h1>A slow evening on the backwaters</h1></div>
+<main>
+  <p class="meta">Demo article · 6 min read · Photos drawn for this demo</p>
+  <p>By the time the boat leaves the jetty the light has already gone soft. The water is flat and wide, and the palms on either bank lean out over it as if they were trying to see their own reflections. <a href="#more">Read the planning notes</a> before you go.</p>
+  <figure><img id="photo" src="photo.jpg" alt="Hills and a lake at dusk (drawn for this demo)" width="960" height="540"><figcaption>Hills and a lake at dusk. Photos keep their normal colours.</figcaption></figure>
+  <p>Most evening trips last about two hours. Bring water, a light jacket for the breeze, and some cash for tea at the halfway stop. The boatman will usually slow down near the paddy fields so you can watch the herons.</p>
+  <p class="note" id="note">Tip: boats fill up quickly on weekends, so book a day ahead.</p>
+  <pre id="code">route: jetty → canal → paddy fields → tea stop → jetty
+time:  about 2 hours</pre>
+  <video id="clip" src="clip.webm" muted loop playsinline preload="auto"></video>
+  <p>An embedded timetable from another page:</p>
+  <iframe id="frame" title="Timetable (demo)" srcdoc="<body style='margin:0;padding:12px;font:15px system-ui;background:#ecfdf5;color:#065f46'><b>Boat timetable (demo)</b><br>17:00, 17:30, 18:00</body>"></iframe>
+  <p id="more">On the way back, the lamps come on in the houses along the bank, one by one. It is the best part of the trip.</p>
+  <p><button id="loadMore" type="button">Load another photo</button> <button id="fs" type="button">Watch the clip full screen</button> <button id="push" type="button">Next section (same page)</button></p>
+  <div id="later"></div>
+  <div style="height:600px"></div>
+</main>
+<script>
+  document.getElementById('loadMore').addEventListener('click', () => {
+    const f = document.createElement('figure');
+    f.innerHTML = '<img id="photo2" src="photo.jpg?2" alt="Another view" width="960" height="540"><figcaption>Loaded later</figcaption>';
+    document.getElementById('later').appendChild(f);
+  });
+  document.getElementById('fs').addEventListener('click', () => { const v = document.getElementById('clip'); v.play(); v.requestFullscreen(); });
+  document.getElementById('push').addEventListener('click', () => history.pushState({}, '', '/article/part-2'));
+</script>
+</body>
+</html>

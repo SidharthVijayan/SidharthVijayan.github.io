@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<title>Team planner: Lakeside Events</title>
+<style>
+  body { margin: 0; font: 17px/1.6 system-ui, Arial, sans-serif; color: #1f2937; background: #f1f7f9; }
+  header { background: #155e75; color: #fff; padding: 24px 56px 20px; }
+  header h1 { margin: 0 0 4px; font-size: 30px; line-height: 1.2; }
+  header p { margin: 0; opacity: .85; font-size: 15px; }
+  main { max-width: 760px; padding: 16px 56px 40px; }
+  .card { background: #fff; border-radius: 10px; padding: 14px 20px; margin: 14px 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h2 { margin: 0 0 6px; font-size: 19px; color: #155e75; }
+  .big { font-size: 20px; font-weight: 600; }
+  .muted { color: #6b7280; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Team planner</h1>
+  <p>Lakeside Events, a demo planning page for Date Difference Calculator.</p>
+</header>
+<main>
+  <div class="card">
+    <h2>Year-end party</h2>
+    <p class="big" id="event">Party night: Thursday, 31 December 2026</p>
+    <p class="muted">Book your seat by the end of the week.</p>
+  </div>
+  <div class="card">
+    <h2>Spring project</h2>
+    <p id="range">The project runs from 1 Jan 2027 to 31 Mar 2027.</p>
+  </div>
+  <div class="card">
+    <h2>Supplier invoice (US office)</h2>
+    <p id="us">Payment due 01/15/2027, renewal on 03/04/2027.</p>
+  </div>
+  <p class="muted" id="foot">Doors open at 10:30 pm. Ticket app version 2.1.26, helpline 98-76-5432.</p>
+</main>
+</body>
+</html>

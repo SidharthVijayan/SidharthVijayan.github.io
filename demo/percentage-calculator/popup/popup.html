@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Percentage Calculator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Percentage Calculator</h1>
+  </header>
+  <p id="source" class="muted small">Select a number or price on a page, right-click it and choose "Percentages for …". Or type one below.</p>
+  <textarea id="text" rows="2" spellcheck="false" aria-label="Number or text (you can edit or type)" placeholder="Type a number or text, for example: ₹1,499 or Was $80, now $60"></textarea>
+  <div class="pickrow"><span id="readas" class="readas"></span><span id="picks" role="group" aria-label="Numbers found in the text, pick one to work with"></span></div>
+  <section id="result" aria-label="Results" aria-live="polite">
+    <div class="card">
+      <div class="head"><label for="pct">Percent</label><span class="field"><input id="pct" type="text" inputmode="decimal" autocomplete="off"><span class="unit">%</span></span></div>
+      <ul id="ofRows" class="rows"></ul>
+      <p id="ofHint" class="hint"></p>
+    </div>
+    <div class="card">
+      <div class="head"><label for="to">Change to</label><span class="field"><input id="to" type="text" inputmode="decimal" autocomplete="off" placeholder="another number"></span></div>
+      <ul id="changeRows" class="rows"></ul>
+      <p id="changeHint" class="hint"></p>
+    </div>
+    <div class="card">
+      <div class="head"><select id="taxName" aria-label="Tax name"><option value="GST">GST</option><option value="VAT">VAT</option><option value="Sales tax">Sales tax</option></select><span class="field"><input id="rate" type="text" inputmode="decimal" autocomplete="off" aria-label="Tax rate"><span class="unit">%</span></span></div>
+      <ul id="taxRows" class="rows"></ul>
+      <p id="taxHint" class="hint"></p>
+    </div>
+  </section>
+  <p id="note" class="muted small"></p>
+  <div id="controls">
+    <button id="copyBtn" class="primary" type="button">Copy results</button>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <footer class="muted">Works offline in your browser. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

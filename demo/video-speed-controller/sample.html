@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<title>Lesson 3: How monsoon clouds form · Monsoon Science (demo course)</title>
+<style>
+  body { margin: 0; font: 16px/1.5 Georgia, "Times New Roman", serif; background: #f5f3ef; color: #1f2937; }
+  header { background: #1e3a8a; color: #fff; padding: 14px 40px; font: 600 15px system-ui, Arial, sans-serif; }
+  main { display: grid; grid-template-columns: 800px 1fr; gap: 28px; padding: 22px 40px; }
+  h1 { font-size: 28px; margin: 0 0 12px; }
+  .player { background: #000; border-radius: 8px; overflow: hidden; width: 800px; height: 450px; }
+  video { display: block; }
+  .controls { display: flex; gap: 10px; align-items: center; margin: 10px 0; font: 14px system-ui, Arial, sans-serif; }
+  aside { font: 14px/1.5 system-ui, Arial, sans-serif; }
+  aside h2 { font-size: 16px; margin: 0 0 8px; }
+  textarea { width: 100%; height: 70px; font: inherit; }
+  iframe { border: 0; display: block; margin: 8px 0; }
+  #bonus video { margin-top: 8px; }
+  .small { color: #6b7280; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>Monsoon Science · a demo course page for testing</header>
+<main>
+  <section>
+    <h1>Lesson 3: How monsoon clouds form</h1>
+    <div class="player"><video id="lecture" src="lecture.webm" width="800" height="450" muted playsinline preload="auto"></video></div>
+    <div class="controls">
+      <button id="playBtn" type="button">Play</button>
+      <label>Site's own speed menu
+        <select id="siteSpeed"><option value="1">Normal</option><option value="1.25">1.25</option><option value="2">2</option></select>
+      </label>
+      <button id="nextPart" type="button">Next part</button>
+      <button id="addBonus" type="button">Show bonus clip</button>
+      <span id="keysSeen" class="small">Keys the page saw: 0</span>
+    </div>
+    <div id="bonus"></div>
+  </section>
+  <aside>
+    <h2>Lesson podcast</h2>
+    <audio id="podcast" src="podcast.webm" controls preload="auto"></audio>
+    <h2>Recap clip</h2>
+    <iframe id="recap" src="recap.html" width="320" height="200" title="Recap clip"></iframe>
+    <h2>Guest lecture (embedded from another site)</h2>
+    <iframe id="guest" src="https://player.example.net/embed/42" width="320" height="200" title="Guest lecture"></iframe>
+    <h2>My notes</h2>
+    <textarea id="notes" placeholder="Type notes here"></textarea>
+    <p class="small">Demo page made for the extension's tests. Video and audio are generated test media.</p>
+  </aside>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

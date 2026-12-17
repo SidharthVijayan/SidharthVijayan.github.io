@@ -1,0 +1,95 @@
+[
+  {
+    "id": 11,
+    "windowId": 1,
+    "index": 0,
+    "active": false,
+    "incognito": false,
+    "audible": false,
+    "mutedInfo": {
+      "muted": false
+    },
+    "title": "Inbox (3) - Demo Mail",
+    "url": "https://mail.example.com/inbox"
+  },
+  {
+    "id": 12,
+    "windowId": 1,
+    "index": 1,
+    "active": false,
+    "incognito": false,
+    "audible": true,
+    "mutedInfo": {
+      "muted": false
+    },
+    "title": "Lo-fi beats to study to - Demo Radio",
+    "url": "https://www.radio.example.com/live/lofi"
+  },
+  {
+    "id": 13,
+    "windowId": 1,
+    "index": 2,
+    "active": true,
+    "incognito": false,
+    "audible": false,
+    "mutedInfo": {
+      "muted": false
+    },
+    "title": "Basil seed pudding recipe",
+    "url": "https://recipes.example.com/basil-seed-pudding"
+  },
+  {
+    "id": 14,
+    "windowId": 1,
+    "index": 3,
+    "active": false,
+    "incognito": false,
+    "audible": true,
+    "mutedInfo": {
+      "muted": true,
+      "reason": "user"
+    },
+    "title": "Autoplay news video - Demo News",
+    "url": "https://news.example.com/video/42"
+  },
+  {
+    "id": 15,
+    "windowId": 1,
+    "index": 4,
+    "active": false,
+    "incognito": false,
+    "audible": false,
+    "mutedInfo": {
+      "muted": true,
+      "reason": "user"
+    },
+    "title": "Podcast episode 7",
+    "url": "https://pod.example.com/ep/7"
+  },
+  {
+    "id": 21,
+    "windowId": 2,
+    "index": 0,
+    "active": true,
+    "incognito": false,
+    "audible": true,
+    "mutedInfo": {
+      "muted": false
+    },
+    "title": "Team call - Demo Meet",
+    "url": "https://meet.example.com/abc-defg"
+  },
+  {
+    "id": 22,
+    "windowId": 2,
+    "index": 1,
+    "active": false,
+    "incognito": false,
+    "audible": true,
+    "mutedInfo": {
+      "muted": false
+    },
+    "title": "",
+    "url": "file:///home/demo/music/song.mp3"
+  }
+]

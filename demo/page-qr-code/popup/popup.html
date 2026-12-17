@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Page QR Code</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Page QR Code</h1>
+  </header>
+  <p id="page" class="muted" title="">Reading this tab's address…</p>
+  <div id="qrBox"><canvas id="qr" width="0" height="0" role="img" aria-label="QR code"></canvas><p id="empty" class="muted"></p></div>
+  <p id="info" class="muted"></p>
+  <ul id="notes"></ul>
+  <label for="text" class="lbl">Text in the QR code <span class="muted">(edit freely)</span></label>
+  <textarea id="text" spellcheck="false" maxlength="4000" placeholder="Type or paste a link or any text."></textarea>
+  <div id="opts">
+    <label for="level">Error correction
+      <select id="level">
+        <option value="L">L (7%)</option>
+        <option value="M" selected>M (15%)</option>
+        <option value="Q">Q (25%)</option>
+        <option value="H">H (30%)</option>
+      </select>
+    </label>
+    <label for="pngSize">PNG size
+      <select id="pngSize">
+        <option value="256">Small (~256 px)</option>
+        <option value="512" selected>Medium (~512 px)</option>
+        <option value="1024">Large (~1024 px)</option>
+        <option value="2048">Print (~2048 px)</option>
+      </select>
+    </label>
+    <button id="resetBtn" type="button" disabled>Use page address</button>
+  </div>
+  <div id="toolbar">
+    <button id="pngBtn" class="primary" type="button" disabled>Save PNG</button>
+    <button id="svgBtn" type="button" disabled>Save SVG</button>
+    <button id="copyImgBtn" type="button" disabled>Copy image</button>
+    <button id="copyBtn" type="button" disabled>Copy text</button>
+  </div>
+  <p id="status" class="muted" role="status"></p>
+  <footer class="muted">Made in your browser when you click. Nothing saved or sent. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

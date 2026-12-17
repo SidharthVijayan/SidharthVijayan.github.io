@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'self' data:; object-src 'none'; media-src 'self' data:; base-uri 'none';">
+<meta charset="utf-8">
+<title>Monsoon Café: brand colours</title>
+<style>
+  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #fdf8f0; color: #3b2f2f; }
+  .hero { height: 230px; background: linear-gradient(120deg, #f97316 0%, #db2777 55%, #7c3aed 100%); color: #fff; padding: 40px 60px; box-sizing: border-box; }
+  .hero h1 { margin: 0 0 8px; font-size: 44px; }
+  .hero p { margin: 0; font-size: 19px; max-width: 520px; }
+  main { padding: 26px 60px; }
+  h2 { margin: 0 0 14px; font-size: 22px; }
+  .swatches { display: flex; gap: 18px; }
+  .sw { width: 150px; }
+  .chip { height: 120px; border-radius: 14px; }
+  .sw b { display: block; margin-top: 8px; font: 600 15px system-ui, sans-serif; }
+  .sw span { font: 13px system-ui, sans-serif; color: #7a6a5f; }
+  .note { margin-top: 22px; font: 15px system-ui, sans-serif; color: #7a6a5f; max-width: 640px; }
+</style>
+</head>
+<body>
+  <div class="hero" id="hero"><h1>Monsoon Café</h1><p>Our colours for menus, signs and the website. Pick them straight from this page.</p></div>
+  <main>
+    <h2>Brand colours</h2>
+    <div class="swatches">
+      <div class="sw"><div class="chip" id="mango" style="background:#f59e0b"></div><b>Mango</b><span>Highlights</span></div>
+      <div class="sw"><div class="chip" id="chili" style="background:#e11d48"></div><b>Chili</b><span>Buttons and offers</span></div>
+      <div class="sw"><div class="chip" id="leaf" style="background:#15803d"></div><b>Curry leaf</b><span>Veg menu</span></div>
+      <div class="sw"><div class="chip" id="monsoon" style="background:#1e40af"></div><b>Monsoon</b><span>Headings</span></div>
+      <div class="sw"><div class="chip" id="cardamom" style="background:#a7f3d0"></div><b>Cardamom</b><span>Backgrounds</span></div>
+    </div>
+    <p class="note">The colour codes are not written on this page on purpose: use the eyedropper to read them.</p>
+  </main>
+</body>
+</html>

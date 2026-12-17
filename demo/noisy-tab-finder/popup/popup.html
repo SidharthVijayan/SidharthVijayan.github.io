@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noisy Tab Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1 id="appName">Noisy Tab Finder</h1>
+  </header>
+  <p id="status" role="status" aria-live="polite">Checking your tabs…</p>
+  <ul id="list" aria-label="Tabs playing sound or muted"></ul>
+  <p id="empty" class="muted" hidden>Tabs show up here as soon as they start playing sound, and stay listed while they are muted.</p>
+  <div id="toolbar">
+    <button id="muteAllBtn" class="primary" type="button" disabled>Mute all</button>
+    <button id="unmuteAllBtn" type="button" disabled>Unmute all</button>
+  </div>
+  <footer class="muted"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> mutes every tab playing sound, press again to unmute. Runs locally; nothing is sent or saved.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Base64 &amp; URL Encoder/Decoder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Base64 &amp; URL Encoder/Decoder</h1>
+  </header>
+  <p id="source" class="muted small">Select text on a page, right-click it and choose "Encode or decode this text". Or paste it below.</p>
+  <label for="text" class="lbl">Text <span class="muted">(you can edit or paste)</span></label>
+  <textarea id="text" rows="3" spellcheck="false" placeholder="For example: chai%20%26%20biscuits or SGVsbG8gd29ybGQ="></textarea>
+  <div id="pickers">
+    <div class="seg three" role="group" aria-label="Encoding">
+      <button id="b64Btn" type="button" aria-pressed="true">Base64</button>
+      <button id="urlBtn" type="button" aria-pressed="false">URL</button>
+      <button id="htmlBtn" type="button" aria-pressed="false">HTML</button>
+    </div>
+    <div class="seg" role="group" aria-label="Direction">
+      <button id="encBtn" type="button" aria-pressed="true">Encode</button>
+      <button id="decBtn" type="button" aria-pressed="false">Decode</button>
+    </div>
+  </div>
+  <section id="result" aria-label="Result" aria-live="polite">
+    <div id="summary" class="readas"></div>
+    <p id="why" class="muted small"></p>
+    <div id="errorBox" hidden>
+      <p id="errorMsg"></p>
+      <button id="gotoBtn" type="button">Show in box</button>
+    </div>
+    <pre id="output" tabindex="0" aria-label="Result"></pre>
+  </section>
+  <p id="note" class="muted small"></p>
+  <div id="controls">
+    <button id="copyBtn" class="primary" type="button">Copy</button>
+    <button id="useBtn" type="button">Use as input</button>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <p id="status" class="muted small" role="status"></p>
+  <details id="settingsBox">
+    <summary>Settings</summary>
+    <label class="check"><input id="urlSafe" type="checkbox"> Base64: URL-safe (- and _, no = padding)</label>
+    <label class="check"><input id="plusSpace" type="checkbox"> URL: space as + (web forms and search links)</label>
+    <label class="check"><input id="wholeUrl" type="checkbox"> URL: encode a whole link (keep : / ? # &amp; =)</label>
+    <label class="check"><input id="htmlAll" type="checkbox"> HTML: also encode non-English letters as &amp;#…;</label>
+  </details>
+  <footer class="muted">Works offline in your browser. Nothing is sent anywhere. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

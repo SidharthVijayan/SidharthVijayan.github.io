@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Favicon &amp; App Icon Viewer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Favicon &amp; App Icon Viewer</h1>
+  </header>
+  <p id="status" class="muted" role="status">Loading this page's icons…</p>
+  <div id="filters" role="group" aria-label="Show">
+    <button type="button" class="chip" data-show="all" aria-pressed="true">All</button>
+    <button type="button" class="chip fix" data-show="fix" aria-pressed="false">Fix <span id="nFix">0</span></button>
+    <button type="button" class="chip check" data-show="check" aria-pressed="false">Check <span id="nCheck">0</span></button>
+  </div>
+  <div id="results">
+    <ul id="checks" aria-label="Page checks"></ul>
+    <div id="groups"></div>
+  </div>
+  <div id="toolbar">
+    <button id="copyBtn" class="primary" type="button" disabled>Copy report</button>
+    <button id="csvBtn" type="button" disabled>Download CSV</button>
+  </div>
+  <footer class="muted">Runs only when you click. Reads the page's icon tags and loads its icon files to measure them; the page is not changed. Nothing is sent to us or stored. By InnerShift Lab.</footer>
+  <script src="../lib/core.js"></script>
+  <script src="../../_shared/chrome-shim.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
